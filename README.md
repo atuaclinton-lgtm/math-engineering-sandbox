@@ -15,5 +15,3 @@ An open-source, interactive learning web sandbox focused on practical math, logi
    ```powershell
    python -m http.server 8000
 
-LICENSE
-Keep it right around this length—clean, scannable, and honest about v1—so you don't spend extra energy over-polishing docs before your trip. When you're ready, we can do the quick visual/UI polish pass on `web/index.html`.
