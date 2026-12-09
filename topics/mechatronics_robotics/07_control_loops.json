@@ -1,0 +1,10 @@
+{
+  "id": "mr_07_control_loops",
+  "title": "Feedback Error & Proportional Control",
+  "why": "Explains how a system measures where it is, compares it to where it should be, and adjusts its output automatically.",
+  "lesson": "Tracking error is target (setpoint) minus measured value: error = target - actual. With simple proportional control, output = Kp * error.",
+  "question": "Target position is 50 mm and current measured position is 38 mm. What is the error (target - actual)?",
+  "answer": "12",
+  "retry_hint": "Subtract 38 from 50.",
+  "deep_explanation": "Error = 50 - 38 = +12 mm. A positive error tells the controller to drive in the positive direction. If Kp is too high, the system can overshoot and oscillate; if too low, it reaches the target slowly."
+}

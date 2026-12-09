@@ -1,0 +1,10 @@
+{
+  "id": "12_number_patterns",
+  "title": "Spotting Step Patterns",
+  "why": "Helps you predict the next value in a row of numbers, tables, or repeating steps.",
+  "lesson": "Look at how the number changes from one step to the next—do you add, subtract, or multiply by the same amount each time?",
+  "question": "Look at this pattern: 3, 6, 12, 24, ... What is the next number?",
+  "answer": "48",
+  "retry_hint": "Check how each number moves to the next: 3 to 6, 6 to 12, 12 to 24.",
+  "deep_explanation": "Each step multiplies by 2: 3 * 2 = 6, 6 * 2 = 12, and 12 * 2 = 24. Applying the same rule one more time gives 24 * 2 = 48."
+}

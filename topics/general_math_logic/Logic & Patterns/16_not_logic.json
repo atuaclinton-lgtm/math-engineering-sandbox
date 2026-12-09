@@ -1,0 +1,10 @@
+{
+  "id": "16_not_logic",
+  "title": "NOT and Flipping Conditions",
+  "why": "Helps you avoid mistakes when reading rules with 'not', 'except', or 'unless'.",
+  "lesson": "NOT flips true to false and false to true. If a rule says 'do NOT pick a number greater than 10', then 10 is allowed, and 11 is not.",
+  "question": "A ticket is valid if you are NOT under 18. Someone is 18. Is the ticket valid? Answer 'yes' or 'no'.",
+  "answer": "yes",
+  "retry_hint": "'Under 18' means 17 or less. Someone who is 18 is not under 18.",
+  "deep_explanation": "Being 18 makes 'under 18' false. Flipping false with NOT makes 'NOT under 18' true, so the ticket is valid."
+}

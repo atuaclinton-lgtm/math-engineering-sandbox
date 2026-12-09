@@ -1,0 +1,10 @@
+{
+  "id": "mr_01_units_conversions",
+  "title": "Units, Scales & Speed Conversions",
+  "why": "Prevents costly math mismatches between mechanical drawings in millimeters, motor speeds in RPM, and physics formulas in meters and radians per second.",
+  "lesson": "To convert RPM (revolutions per minute) to radians per second (rad/s), multiply by 2 * pi and divide by 60 (since 1 full turn is 2 * pi rad and 1 minute is 60 seconds). Use pi = 3.14 for quick checks.",
+  "question": "A shaft spins at 60 RPM. How many full turns per second is that?",
+  "answer": "1",
+  "retry_hint": "60 revolutions in 60 seconds means dividing 60 by 60.",
+  "deep_explanation": "Because 1 minute has 60 seconds, 60 RPM equals 60 revolutions every 60 seconds, or 1 revolution per second. In radians per second, 1 turn per second is 2 * pi rad/s (about 6.28 rad/s)."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ee_06_transistors_switches",
+  "title": "Switching Loads & Inductive Kickback",
+  "why": "Protects microcontrollers and logic pins when switching motors, relays, or coils that store magnetic energy.",
+  "lesson": "Microcontroller pins usually supply only a few milliamps, so use a transistor or MOSFET switch for heavier loads—and put a flyback (freewheel) diode across inductive coils to give current a safe path when switching off.",
+  "question": "A low-side switch turns off a coil carrying 1.5 A. If a flyback diode is placed properly across the coil, what is the peak current immediately entering the diode at turn-off in amps (A)?",
+  "answer": "1.5",
+  "retry_hint": "Inductive current resists sudden drops and transfers into the diode path at roughly the same initial current.",
+  "deep_explanation": "Right at switch-off, the coil current starts around 1.5 A and decays through the flyback diode loop rather than spiking voltage across the switch. Always check diode voltage and current ratings against the supply and load."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ee_01_ohms_law_power",
+  "title": "Ohm's Law & Resistor Power Rating",
+  "why": "Keeps current-limiting resistors and circuit traces from overheating or burning out when driving LEDs, signals, or loads.",
+  "lesson": "Ohm's law relates voltage (V), current (I), and resistance (R): V = I * R. Electrical power in watts is P = V * I (or P = I^2 * R). Always pick a resistor power rating with margin above calculated P.",
+  "question": "A 12 V supply drives a 2 A load. What is the electrical power in watts (W)?",
+  "answer": "24",
+  "retry_hint": "Multiply voltage (12 V) by current (2 A).",
+  "deep_explanation": "Power P = V * I = 12 V * 2 A = 24 W. If a small 0.25 W resistor ever saw 24 W, it would overheat and fail immediately—so checking wattage matters just as much as resistance."
+}

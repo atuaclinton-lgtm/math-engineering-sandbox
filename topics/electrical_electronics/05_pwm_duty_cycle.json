@@ -1,0 +1,10 @@
+{
+  "id": "ee_05_pwm_duty_cycle",
+  "title": "PWM Duty Cycle & Average Output",
+  "why": "Lets you control motor speed, LED brightness, or average power cleanly using digital high/low switching pulses.",
+  "lesson": "Duty cycle is the percentage of one full switching period that the signal stays HIGH. For a digital signal switching between 0 V and V_supply, the ideal average voltage is V_avg = duty_cycle * V_supply.",
+  "question": "A 12 V supply switches with a 25% PWM duty cycle. What is the ideal average voltage in volts (V)?",
+  "answer": "3",
+  "retry_hint": "Convert 25% to 0.25 and multiply by 12 V.",
+  "deep_explanation": "V_avg = 0.25 * 12 V = 3 V. For motors and heaters, thermal and mechanical inertia smooth out rapid pulses, though switching frequency still needs to be fast enough to avoid annoying whine or noticeable flicker."
+}

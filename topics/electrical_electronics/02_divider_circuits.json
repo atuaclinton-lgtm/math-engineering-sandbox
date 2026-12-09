@@ -1,0 +1,10 @@
+{
+  "id": "ee_02_divider_circuits",
+  "title": "Voltage Dividers & ADC Input Limits",
+  "why": "Scales higher sensor or battery voltages down into a safe input range (such as 0–3.3 V or 0–5 V) for a microcontroller pin.",
+  "lesson": "For two resistors R1 (top, connected to Vin) and R2 (bottom, connected to ground) in series, Vout = Vin * (R2 / (R1 + R2)). Equal resistors (R1 = R2) cut Vin in half.",
+  "question": "A voltage divider uses R1 = 10 kOhm and R2 = 10 kOhm across a 10 V source. What is Vout in volts?",
+  "answer": "5",
+  "retry_hint": "With equal top and bottom resistors, the voltage splits evenly in half.",
+  "deep_explanation": "Vout = 10 V * (10 / (10 + 10)) = 10 * 0.5 = 5 V. Remember that loading Vout with a low-resistance input can pull the voltage lower than the ideal formula predicts."
+}

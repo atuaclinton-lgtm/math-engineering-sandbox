@@ -1,0 +1,9 @@
+{
+  "id": "07_negative_numbers",
+  "title": "Negative Numbers and Direction",
+  "why": "Used for temperatures below zero, bank balances, and moving backward or down.",
+  "lesson": "A minus sign flips direction on a number line. Adding a negative step moves left; subtracting a negative step moves right.",
+  "question": "The temperature is -4 degrees and drops by 6 degrees. What is the new temperature?",
+  "answer": "-10",
+  "retry_hint": "Start at -4 and move 6 steps further below zero (to the left on a number line)."
+}

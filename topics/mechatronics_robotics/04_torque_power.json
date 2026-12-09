@@ -1,0 +1,10 @@
+{
+  "id": "mr_04_torque_power",
+  "title": "Torque, Lever Arms & Gear Trade-Offs",
+  "why": "Helps you check whether an actuator has enough twisting force (torque) to lift or hold a load without stalling.",
+  "lesson": "Torque is force times perpendicular distance from the pivot (tau = F * d). A gear ratio that multiplies torque by 5 usually divides speed by 5 (ignoring friction losses).",
+  "question": "A force of 12 N acts at a distance of 0.5 m from a pivot. What is the torque in N*m?",
+  "answer": "6",
+  "retry_hint": "Multiply 12 by 0.5.",
+  "deep_explanation": "Torque measures rotational push: tau = 12 N * 0.5 m = 6 N*m. Longer moment arms increase torque for the same force, which also increases bending stress on brackets and shafts."
+}

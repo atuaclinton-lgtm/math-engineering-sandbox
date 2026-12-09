@@ -1,0 +1,10 @@
+{
+  "id": "ee_04_capacitors_rc_time",
+  "title": "RC Time Constants & Filtering/Timing",
+  "why": "Helps predict how fast a signal smooths out, debounces, or charges/discharges through a resistor-capacitor pair.",
+  "lesson": "The RC time constant is tau = R * C (with R in ohms and C in farads, giving seconds). After 1*tau, a charging capacitor reaches about 63.2% of the step change; after 5*tau, it is over 99% settled.",
+  "question": "A resistor of 1000 Ohm and a capacitor of 0.002 F form an RC circuit. What is the time constant tau in seconds?",
+  "answer": "2",
+  "retry_hint": "Multiply resistance (1000) by capacitance (0.002).",
+  "deep_explanation": "tau = R * C = 1000 * 0.002 = 2 seconds. Increasing either R or C slows down how quickly the voltage across the capacitor changes."
+}

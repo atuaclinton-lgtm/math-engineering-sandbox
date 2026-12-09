@@ -1,0 +1,9 @@
+{
+  "id": "08_exponents",
+  "title": "Exponents and Repeated Multiplying",
+  "why": "Gives a short way to write big repeated multiplications in areas, volumes, and growth.",
+  "lesson": "In 2^3, 2 is the base number you multiply, and 3 is how many times you multiply it by itself: 2 * 2 * 2 = 8.",
+  "question": "What is 3^2?",
+  "answer": "9",
+  "retry_hint": "Multiply 3 by itself 2 times: 3 * 3."
+}

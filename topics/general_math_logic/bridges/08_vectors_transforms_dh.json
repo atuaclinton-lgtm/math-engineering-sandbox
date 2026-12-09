@@ -1,0 +1,10 @@
+{
+  "id": "math_08_vectors_transforms_dh",
+  "title": "Vectors, Spatial Transforms & Denavit-Hartenberg",
+  "why": "Maps coordinates between robot joints, end-effectors, camera frames, and world space using homogeneous transformation matrices.",
+  "lesson": "A 2D/3D vector dot product measures directional alignment (A · B = |A||B|cos(theta)), while the cross product gives a perpendicular rotation vector. Denavit-Hartenberg (D-H) parameters use 4 variables (theta, d, a, alpha) per link to chain transformations across robotic manipulator joints.",
+  "question": "Two 2D vectors A = [3, 0] and B = [0, 4] represent orthogonal link offsets. What is their dot product A · B?",
+  "answer": "0",
+  "retry_hint": "Dot product of [x1, y1] and [x2, y2] is (x1*x2) + (y1*y2).",
+  "deep_explanation": "A · B = (3 * 0) + (0 * 4) = 0. A dot product of zero proves two vectors are perfectly perpendicular (90 degrees apart), which means movement along vector A contributes zero displacement along vector B."
+}

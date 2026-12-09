@@ -1,0 +1,10 @@
+{
+  "id": "mr_05_actuators_profiles",
+  "title": "Stepper Steps & Motion Profiles",
+  "why": "Helps you predict exact angular or linear steps and avoid sudden jerks that cause missed steps or mechanical vibration.",
+  "lesson": "A full 360-degree circle divided by step angle gives steps per revolution. For example, a 1.8-degree stepper takes 360 / 1.8 = 200 full steps per revolution.",
+  "question": "A stepper motor has a 1.8-degree step angle. How many full steps make one complete 360-degree turn?",
+  "answer": "200",
+  "retry_hint": "Divide 360 by 1.8.",
+  "deep_explanation": "360 / 1.8 = 200 full steps per revolution. If you enable 8x microstepping, each full step splits into 8 microsteps (200 * 8 = 1600 microsteps per turn), making motion smoother though holding torque per microstep is smaller than a full step."
+}

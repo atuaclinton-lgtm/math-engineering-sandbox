@@ -1,0 +1,10 @@
+{
+  "id": "ee_11_decoupling_capacitors",
+  "title": "Decoupling Capacitors & Power Rail Noise",
+  "why": "Supplies local high-frequency current pulses to microcontrollers and ICs, preventing voltage dips and resets when logic gates switch.",
+  "lesson": "Decoupling capacitors act as tiny local power reservoirs placed as close as possible to IC power pins. A 0.1 uF ceramic capacitor filters high-frequency noise spikes, while a 10 uF to 100 uF bulk electrolytic/tantalum capacitor handles lower-frequency load surges.",
+  "question": "What standard capacitance value in microfarads (uF) is most commonly placed right at every IC power pin for high-frequency decoupling?",
+  "answer": "0.1",
+  "retry_hint": "Enter 0.1 (the universal standard value for IC pin decoupling).",
+  "deep_explanation": "0.1 uF ceramic capacitors have low equivalent series resistance (ESR) and inductance (ESL), enabling them to dump charge in nanoseconds during fast digital state transitions."
+}

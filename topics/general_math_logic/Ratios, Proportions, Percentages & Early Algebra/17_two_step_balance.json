@@ -1,0 +1,10 @@
+{
+  "id": "17_two_step_balance",
+  "title": "Two-Step Equations",
+  "why": "Helps you unpack real-world totals like a flat fee plus a per-item cost.",
+  "lesson": "Undo adding or subtracting first, then undo multiplying or dividing—doing the same thing to both sides.",
+  "question": "If 2x + 3 = 11, what is x?",
+  "answer": "4",
+  "retry_hint": "First subtract 3 from 11 to get 2x = 8. Then divide 8 by 2.",
+  "deep_explanation": "Start with 2x + 3 = 11. Subtract 3 from both sides to get 2x = 8. Divide both sides by 2 to get x = 4. Check: 2(4) + 3 = 11."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ee_09_pullup_pulldown",
+  "title": "Pull-Up / Pull-Down Resistors & Floating Pins",
+  "why": "Ensures digital input pins sit at a deterministic HIGH or LOW logic state when switches, buttons, or open-drain outputs are open.",
+  "lesson": "An unconnected microcontroller pin is 'floating' and picks up stray electromagnetic noise, fluctuating randomly. A pull-up resistor (typically 10 kOhm) ties the pin to VCC so it stays HIGH until a switch connects it directly to GND.",
+  "question": "A 10 kOhm pull-up resistor connects a 3.3 V pin to VCC. When the button is NOT pressed (open switch), how many volts are measured at the input pin?",
+  "answer": "3.3",
+  "retry_hint": "When open, negligible current flows, so the pin sits at full VCC voltage.",
+  "deep_explanation": "Because high-impedance digital input pins draw almost zero current, zero voltage drops across the 10 kOhm resistor, pulling the pin solidly to 3.3 V. Pressing the button pulls it to 0 V."
+}

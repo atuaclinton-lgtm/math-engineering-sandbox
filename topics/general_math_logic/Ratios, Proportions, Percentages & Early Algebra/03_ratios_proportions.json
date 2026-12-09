@@ -1,0 +1,9 @@
+{
+  "id": "03_ratios_proportions",
+  "title": "Ratios and Proportions",
+  "why": "Helps you scale recipes, mix liquids, or resize things without messing up the balance.",
+  "lesson": "A ratio compares two amounts, like 2 cups of water to 1 cup of rice (2:1). If you double one side, double the other to keep the same proportion.",
+  "question": "A drink mix uses 2 scoops of powder for 3 cups of water. How many scoops do you need for 6 cups of water?",
+  "answer": "4",
+  "retry_hint": "6 cups of water is 2 times 3 cups, so multiply the powder by 2 as well."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ee_08_power_regulators",
+  "title": "Linear vs. Switching Regulators & Heat",
+  "why": "Prevents hot linear regulators from throttling or shutting down when stepping down a higher battery voltage to logic levels.",
+  "lesson": "A linear regulator drops excess voltage (Vin - Vout) as heat: roughly P_heat ≈ (Vin - Vout) * I_load. A buck (switching) regulator is much more efficient when stepping down a large voltage gap with noticeable current.",
+  "question": "A linear regulator drops 7 V (from 12 V down to 5 V) while supplying 0.5 A. Roughly how much power is dissipated as heat in watts (W)?",
+  "answer": "3.5",
+  "retry_hint": "Multiply the voltage drop (7 V) by the current (0.5 A).",
+  "deep_explanation": "P_heat ≈ 7 V * 0.5 A = 3.5 W. Dissipating 3.5 W in a small package without copper area or a heatsink can get very hot quickly, which is why buck converters shine for higher-current step-downs."
+}

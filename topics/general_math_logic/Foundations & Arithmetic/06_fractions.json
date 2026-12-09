@@ -1,0 +1,9 @@
+{
+  "id": "06_fractions",
+  "title": "Fractions as Parts of a Whole",
+  "why": "Helps you split amounts fairly, read measurements, and combine parts of a whole.",
+  "lesson": "The bottom number (denominator) shows how many equal parts make one whole. The top number (numerator) shows how many of those parts you have.",
+  "question": "A pie is cut into 8 equal slices and you eat 3 slices. What fraction of the pie is left? Write as a/b.",
+  "answer": "5/8",
+  "retry_hint": "Start with 8 equal slices total and subtract the 3 slices eaten: 8 - 3 = 5 slices left out of 8."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ee_10_flyback_hbridge",
+  "title": "H-Bridges, Motor Direction & Braking",
+  "why": "Allows bidirectional DC motor speed control, active electronic braking, and protection against reverse inductive voltage spikes.",
+  "lesson": "An H-bridge uses 4 switches (FETs). Closing top-left + bottom-right drives the motor forward; top-right + bottom-left drives reverse. Closing both bottom switches shorts the motor terminals together, generating counter-EMF that actively brakes the rotor.",
+  "question": "How many total semiconductor switches are arranged in a standard single DC motor H-bridge configuration?",
+  "answer": "4",
+  "retry_hint": "An H-bridge forms an 'H' shape with 2 switches on the left branch and 2 on the right.",
+  "deep_explanation": "An H-bridge has 4 switches. Never turn ON both top and bottom switches on the same side at the same time—this causes a direct short circuit from VCC to GND known as 'shoot-through'."
+}

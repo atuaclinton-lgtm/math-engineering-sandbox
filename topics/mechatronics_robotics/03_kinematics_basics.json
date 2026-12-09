@@ -1,0 +1,10 @@
+{
+  "id": "mr_03_kinematics_basics",
+  "title": "Linear Travel & Lead/Belt Motion",
+  "why": "Connects rotary motor turns to straight-line travel along rails, belts, screws, or vertical lifts.",
+  "lesson": "Distance traveled along a straight axis equals steps or turns multiplied by distance per step or turn. For example, if one full turn moves a carriage 20 mm, 4 turns move it 80 mm.",
+  "question": "A linear drive moves 15 mm per full turn. How many millimeters does it move in 3 full turns?",
+  "answer": "45",
+  "retry_hint": "Multiply distance per turn (15 mm) by the number of turns (3).",
+  "deep_explanation": "Kinematics describes motion without worrying about forces yet. Each full turn advances 15 mm, so 3 turns give 3 * 15 = 45 mm of travel."
+}

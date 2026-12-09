@@ -1,0 +1,10 @@
+{
+  "id": "mr_09_vision_spatial_geometry",
+  "title": "Pixel Scale & Camera Field of View",
+  "why": "Connects what a camera sees in an image to real-world sizes and positions on a surface or object being inspected.",
+  "lesson": "If a 100 mm span across a target covers 400 pixels in an image (at a fixed distance), each pixel represents 100 / 400 = 0.25 mm.",
+  "question": "A 60 mm marker spans 120 pixels across in a camera view at a fixed distance. How many millimeters is 1 pixel?",
+  "answer": "0.5",
+  "retry_hint": "Divide the real size (60 mm) by the pixel width (120 pixels).",
+  "deep_explanation": "Scale = real_width / pixel_width = 60 / 120 = 0.5 mm per pixel. If the camera moves closer or further away without recalibrating, that scale changes, so distance and focus stay closely tied to measurement accuracy."
+}

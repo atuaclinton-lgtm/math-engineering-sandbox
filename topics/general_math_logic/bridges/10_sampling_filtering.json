@@ -1,0 +1,10 @@
+{
+  "id": "math_10_sampling_filtering",
+  "title": "Sampling Rate, Sensor Noise & Moving Averages",
+  "why": "Smooths out noisy ADC or distance sensor readings so control loops don't react violently to single-sample spikes.",
+  "lesson": "A simple moving average filter takes the sum of the last N raw samples and divides by N. Sampling frequency f_s must satisfy Nyquist (f_s >= 2 * f_max) to avoid signal aliasing.",
+  "question": "A distance sensor returns 4 consecutive readings: 10 cm, 12 cm, 14 cm, and 10 cm. What is the 4-sample moving average in cm?",
+  "answer": "11.5",
+  "retry_hint": "Add all 4 values (10 + 12 + 14 + 10 = 46) and divide by 4.",
+  "deep_explanation": "Average = (10 + 12 + 14 + 10) / 4 = 46 / 4 = 11.5 cm. Moving averages lag slightly behind sudden changes, so picking window size N balances noise suppression against response time."
+}

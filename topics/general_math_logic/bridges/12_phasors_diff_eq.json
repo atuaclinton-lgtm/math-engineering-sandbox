@@ -1,0 +1,10 @@
+{
+  "id": "math_12_phasors_diff_eq",
+  "title": "Complex Numbers, Phasors & System Damping",
+  "why": "Models AC circuit impedance, frequency response, and transient second-order damping (overdamped vs. underdamped) in physical systems.",
+  "lesson": "In AC analysis, sinusoidal signals are represented as complex phasors V = V_peak * e^(j*phi) = V_peak * (cos(phi) + j*sin(phi)), turning differential equations into algebraic equations. System damping ratio zeta dictates overshoot: zeta < 1 is underdamped (oscillates), zeta = 1 is critically damped (fastest no-overshoot settling).",
+  "question": "If a second-order control system has a damping ratio zeta = 1.0, what damping state is the system in?",
+  "answer": "critically damped",
+  "retry_hint": "Type 'critically damped' (zeta = 1.0 means no oscillation with fastest settling).",
+  "deep_explanation": "When zeta = 1.0, the system is critically damped—it returns to target as fast as possible without overshooting. When zeta < 1, it rings (underdamped); when zeta > 1, it responds sluggishly (overdamped)."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ee_03_kirchhoffs_laws",
+  "title": "Kirchhoff's Current & Voltage Laws",
+  "why": "Lets you account for every branch current and voltage drop in a circuit so no current or voltage 'disappears' during debugging.",
+  "lesson": "KCL (Current Law): total current entering a junction equals total current leaving it. KVL (Voltage Law): the sum of voltage drops around a closed loop equals the source voltage.",
+  "question": "Three branch currents leave a node carrying 2 A, 3 A, and 1 A. How many amps of current enter the node?",
+  "answer": "6",
+  "retry_hint": "Add all outgoing currents together: 2 + 3 + 1.",
+  "deep_explanation": "By KCL, current entering = current leaving = 2 + 3 + 1 = 6 A. If your measured branch currents don't add up to the supply current, there is an uncounted path, bad ground, or measurement error."
+}

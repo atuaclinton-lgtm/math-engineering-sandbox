@@ -1,0 +1,9 @@
+{
+  "id": "09_logic_statements",
+  "title": "If-Then Rules and Flipping Them",
+  "why": "Helps you spot when a rule works backward and when it does not—useful in math, coding, and everyday choices.",
+  "lesson": "If A is true, then B is true does not automatically mean B makes A true. For example, if it rains, the ground gets wet—but wet ground can also come from a sprinkler.",
+  "question": "Rule: If a number is a multiple of 4, then it is even. If a number is even, MUST it be a multiple of 4? Answer 'yes' or 'no'.",
+  "answer": "no",
+  "retry_hint": "Try the number 6: 6 is even, but 6 cannot be divided evenly by 4."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mr_08_state_machines",
+  "title": "State Machines & Step Sequencing",
+  "why": "Keeps multi-step machines—like scanning, homing, or inspection routines—clear, predictable, and safe when conditions change.",
+  "lesson": "A finite state machine is in one clear state at a time (such as IDLE, MOVE, SCAN, DONE) and switches states only when a specific trigger condition happens.",
+  "question": "A controller is in STATE_SCAN and only moves to STATE_DONE when 'scan_complete == true'. If 'scan_complete == false', which state stays active?",
+  "answer": "STATE_SCAN",
+  "retry_hint": "The transition rule has not triggered yet, so no state change happens.",
+  "deep_explanation": "Without a true transition condition, the machine remains in STATE_SCAN. Explicit states plus timeout or fault checks prevent spaghetti 'if/else' flags from getting stuck mid-routine."
+}

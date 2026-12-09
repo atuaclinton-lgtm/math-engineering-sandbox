@@ -1,0 +1,10 @@
+{
+  "id": "ee_07_opamp_scaling",
+  "title": "Op-Amp Gain & Signal Scaling",
+  "why": "Boosts or scales small sensor signals so they use a microcontroller's ADC range cleanly without clipping.",
+  "lesson": "For a non-inverting amplifier with feedback resistor Rf and ground resistor Rg, ideal voltage gain is Gain = 1 + (Rf / Rg). Output voltage is Vout = Gain * Vin (within the op-amp's supply rails).",
+  "question": "A non-inverting op-amp stage has Rf = 30 kOhm and Rg = 10 kOhm. What is its voltage gain?",
+  "answer": "4",
+  "retry_hint": "Compute 1 + (30 / 10).",
+  "deep_explanation": "Gain = 1 + (30 / 10) = 1 + 3 = 4. If Vin = 0.5 V, Vout becomes 2.0 V—just remember an op-amp cannot push Vout past its positive or negative power supply rails."
+}

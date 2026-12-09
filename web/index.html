@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math &amp; Engineering Sandbox</title>
+  <style>
+    :root {
+      --bg: #fdfaf5;
+      --surface: #ffffff;
+      --surface-soft: #f3f7fc;
+      --ink: #1e293b;
+      --muted: #5b6b82;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+      --logic-bg: #dcfce7;
+      --logic-ink: #166534;
+      --hack-bg: #f3e8ff;
+      --hack-ink: #6b21a8;
+      --math-bg: #e0f2fe;
+      --math-ink: #075985;
+      --eng-bg: #fef3c7;
+      --eng-ink: #92400e;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: linear-gradient(180deg, #fffdf9 0%, #f1f6ff 100%);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    header {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 20px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .compartments {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 4px 20px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 8px 20px 48px;
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 20px;
+    }
+
+    @media (max-width: 780px) {
+      .container { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    .controls-top {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 12px;
+      width: 100%;
+    }
+
+    .search-row input {
+      flex: 1;
+      min-width: 0;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      font-size: 0.9rem;
+    }
+
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: transform 0.08s ease, background 0.15s ease;
+    }
+
+    button:hover { background: var(--surface-soft); }
+    button:active { transform: scale(0.98); }
+
+    button.active-tab {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #1e3a8a;
+    }
+
+    button.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    button.primary:hover { background: #1d4ed8; }
+
+    .topic-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 440px;
+      overflow-y: auto;
+    }
+
+    .topic-btn {
+      text-align: left;
+      width: 100%;
+      background: var(--surface-soft);
+      border-color: transparent;
+    }
+
+    .topic-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #1e3a8a;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .badge.math { background: var(--math-bg); color: var(--math-ink); }
+    .badge.logic { background: var(--logic-bg); color: var(--logic-ink); }
+    .badge.hack { background: var(--hack-bg); color: var(--hack-ink); }
+    .badge.eng { background: var(--eng-bg); color: var(--eng-ink); }
+
+    .card-box {
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 12px 0;
+    }
+
+    .card-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    input[type="text"] {
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      font-size: 0.95rem;
+      width: 220px;
+      max-width: 100%;
+    }
+
+    .feedback {
+      margin-top: 10px;
+      font-weight: 600;
+    }
+
+    .request-box {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .request-box a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+:root {
+  --bg-canvas: #f4f7fb;
+  --bg-surface: #ffffff;
+  --bg-card: #f8fafc;
+  --bg-card-alt: #f1f6fb;
+  --border-subtle: #dbe4ef;
+  --border-strong: #c2d1e3;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --accent-primary: #1d4ed8;
+  --accent-primary-hover: #1e40af;
+  --accent-teal: #0f766e;
+  --accent-soft: #eff6ff;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  background-image:
+    linear-gradient(to right, rgba(29, 78, 216, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 78, 216, 0.035) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--text-main);
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* Slightly tighter top controls & search/filter spacing */
+.controls-top,
+.top-bar {
+  gap: 8px;
+}
+
+/* Compact, scannable topic list items in the sidebar */
+.topic-btn,
+.topic-item,
+.sidebar button.topic {
+  padding: 7px 10px;
+  font-size: 0.875rem;
+  line-height: 1.3;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.topic-btn:hover,
+.topic-item:hover {
+  border-color: var(--accent-primary);
+  background: var(--accent-soft);
+}
+
+/* Subtle lab accent stripes on lesson cards */
+.card-box,
+.lesson-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+/* Clean inline technical notation / symbols */
+.math-symbol,
+code.tech-inline {
+  font-family: "Cambria Math", "STIX Two Text", "DejaVu Sans", monospace;
+  background: #e8eef7;
+  color: #0f172a;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.95em;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Math &amp; Engineering Sandbox</h1>
+      <p class="subtitle">Plain explanations, quick checks, smart shortcuts, and engineering compartments.</p>
+    </div>
+    <div id="progressText" class="subtitle">Completed: 0</div>
+  </header>
+
+  <nav class="compartments" aria-label="Topic compartments">
+    <button id="tab-general" class="active-tab">General Math &amp; Logic</button>
+    <button id="tab-mechatronics">Mechatronics &amp; Robotics</button>
+    <button id="tab-ee">Electrical &amp; Electronics</button>
+  </nav>
+
+  <main class="container">
+    <aside class="panel">
+      <div class="search-row">
+        <input id="searchInput" type="text" placeholder="Search topics..." aria-label="Search topics" />
+        <button id="searchBtn" class="primary">Search</button>
+        <button id="clearSearchBtn" title="Clear search">Clear</button>
+      </div>
+
+      <div class="controls-top">
+        <button id="randomBtn" class="primary">Random Topic</button>
+      </div>
+
+      <div id="topicList" class="topic-list"></div>
+
+      <div class="sidebar-footer" style="padding: 12px; border-top: 1px solid #e2e8f0; font-size: 0.85rem; color: #64748b;">
+  <p style="margin: 0 0 4px 0; font-weight: 600; color: #334155;">Got feedback or a topic request?</p>
+  <p style="margin: 0;">
+    Have a suggestion to improve the site, report a bug, or request a topic?
+    <a href="YOUR_GITHUB_ISSUES_URL" target="_blank" rel="noopener noreferrer" style="color: #2563eb; text-decoration: none;">Open a GitHub issue</a>
+    or email <a href="mailto:atuaclinton@gmail.com" style="color: #2563eb; text-decoration: none;">CONTACT_EMAIL</a> (swap in a dedicated project email later).
+  </p>
+</div>
+    </aside>
+
+    <section class="panel" id="lessonArea">
+      <p class="subtitle">Loading compartment...</p>
+    </section>
+  </main>
+
+  <script>
+   const COMPARTMENT_META = {
+  general: {
+    label: "General Math & Logic",
+    badge: { cls: "math", text: "General Math & Logic" }
+  },
+  mechatronics: {
+    label: "Mechatronics & Robotics",
+    badge: { cls: "eng", text: "Mechatronics & Robotics" }
+  },
+  ee: {
+    label: "Electrical & Electronics",
+    badge: { cls: "eng", text: "Electrical & Electronics" }
+  }
+};
+
+let manifestData = { general: [], mechatronics: [], ee: [] };
+
+async function loadManifest() {
+  try {
+    const res = await fetch("../topics/manifest.json");
+    if (res.ok) {
+      manifestData = await res.json();
+    }
+  } catch (_) {
+    manifestData = { general: [], mechatronics: [], ee: [] };
+  }
+}
+
+    let activeCompartment = "general";
+    let allLessons = [];
+    let visibleLessons = [];
+    let currentLessonId = null;
+    const completed = new Set();
+
+function detectBadge(id, compartmentKey) {
+  if (compartmentKey !== "general" && COMPARTMENT_META[compartmentKey]) {
+    return COMPARTMENT_META[compartmentKey].badge;
+  }
+  if (id.includes("hack")) return { cls: "hack", text: "Smart Hack" };
+  if (id.includes("logic")) return { cls: "logic", text: "Logic" };
+  return { cls: "math", text: "Math" };
+}
+    function updateProgress() {
+      document.getElementById("progressText").textContent = `Completed: ${completed.size}`;
+    }
+
+    function applySearchFilter() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      if (!query) {
+        visibleLessons = [...allLessons];
+      } else {
+        visibleLessons = allLessons.filter((item) => {
+          const hay = [
+            item.title,
+            item.why,
+            item.lesson,
+            item.question,
+            item.deep_explanation || ""
+          ].join(" ").toLowerCase();
+          return hay.includes(query);
+        });
+      }
+
+      renderSidebar();
+      if (visibleLessons.length > 0) {
+        const stillVisible = visibleLessons.find((x) => x.id === currentLessonId);
+        selectLessonById(stillVisible ? stillVisible.id : visibleLessons[0].id);
+      } else {
+        document.getElementById("lessonArea").innerHTML = `
+          <span class="badge eng">${COMPARTMENTS[activeCompartment].label}</span>
+          <h2 style="margin: 4px 0 10px;">No Matching Topics</h2>
+          <p class="subtitle">Try another keyword or click <strong>Clear</strong> to see all topics in this compartment.</p>
+        `;
+      }
+    }
+
+    function renderSidebar() {
+      const listEl = document.getElementById("topicList");
+      listEl.innerHTML = "";
+
+      if (visibleLessons.length === 0) {
+        listEl.innerHTML = `<p class="subtitle">No topics match in this compartment.</p>`;
+        return;
+      }
+
+      visibleLessons.forEach((item, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "topic-btn" + (item.id === currentLessonId ? " active" : "");
+        const doneMark = completed.has(item.id) ? " ✓" : "";
+        btn.textContent = `${idx + 1}. ${item.title}${doneMark}`;
+        btn.onclick = () => selectLessonById(item.id);
+        listEl.appendChild(btn);
+      });
+    }
+
+    function fetchTopicById(id) {
+      return visibleLessons.find((item) => item.id === id) || null;
+    }
+function formatTechText(raw) {
+  if (!raw) return "";
+  let out = String(raw);
+
+  // Replace common ASCII math/engineering words & operators with clean symbols
+  out = out
+    .replace(/\btheta\b/gi, "θ")
+    .replace(/\btau\b/gi, "τ")
+    .replace(/\bzeta\b/gi, "ζ")
+    .replace(/\bpi\b/gi, "π")
+    .replace(/\bomega\b/gi, "ω")
+    .replace(/\balpha\b/gi, "α")
+    .replace(/\bOhm\b/g, "Ω")
+    .replace(/\buF\b/g, "µF")
+    .replace(/\s\*\s/g, " × ")
+    .replace(/\b10\^2\b/g, "10²")
+    .replace(/\bt\^2\b/g, "t²")
+    .replace(/\br\^2\b/g, "r²");
+
+  return out;
+}
+   function selectLessonById(id) {
+      const item = fetchTopicById(id);
+      const area = document.getElementById("lessonArea");
+
+      if (!item) {
+        currentLessonId = null;
+        area.innerHTML = `
+          <span class="badge eng">${COMPARTMENTS[activeCompartment].label}</span>
+          <h2 style="margin: 4px 0 10px;">Compartment Ready for Topics</h2>
+          <p class="subtitle">Add JSON lesson files to this folder and list them in <code>COMPARTMENTS.${activeCompartment}.files</code> so they get fetched and returned here automatically.</p>
+        `;
+        return;
+      }
+
+      currentLessonId = item.id;
+      renderSidebar();
+
+      const tag = detectBadge(item.id, activeCompartment);
+      const deepText = formatTechText(item.deep_explanation) ||
+        `Check the clue (${formatTechText(item.retry_hint)}) and connect it back to: ${formatTechText(item.lesson)}`;
+
+      area.innerHTML = `
+        <span class="badge ${tag.cls}">${tag.text}</span>
+        <h2 style="margin: 4px 0 12px;">${formatTechText(item.title)}</h2>
+
+        <div class="card-box">
+          <div class="card-label">Why It Matters (Application)</div>
+          <div>${formatTechText(item.why)}</div>
+        </div>
+
+        <div class="card-box">
+          <div class="card-label">How It Works (Calculation &amp; Idea)</div>
+          <div>${formatTechText(item.lesson)}</div>
+        </div>
+
+        <div class="card-box">
+          <div class="card-label">Try It</div>
+          <p style="margin-top: 4px;">${formatTechText(item.question)}</p>
+          <div class="controls-top">
+            <input id="answerInput" type="text" placeholder="Type your answer..." />
+            <button id="checkBtn" class="primary">Check</button>
+            <button id="hintBtn">Hint</button>
+            <button id="deepBtn">Deeper Breakdown</button>
+          </div>
+          <div id="feedback" class="feedback"></div>
+          <div id="extraBox" class="card-box" style="display:none; background:#fff;"></div>
+<div id="followUpBox" class="card-box" style="display:none; background:#f8fafc; margin-top:10px;"></div>
+        </div>
+      `;
+
+      const extraBox = document.getElementById("extraBox");
+      const feedback = document.getElementById("feedback");
+      const input = document.getElementById("answerInput");
+
+      document.getElementById("checkBtn").onclick = () => {
+        const guess = input.value.trim().toLowerCase();
+        if (!guess) {
+          feedback.textContent = "Type an answer first.";
+          return;
+        }
+        if (guess === String(item.answer).trim().toLowerCase()) {
+          feedback.textContent = "Nice! You nailed it.";
+          completed.add(item.id);
+          updateProgress();
+          renderSidebar();
+        } else {
+          feedback.textContent = "Not quite — try again, hit Hint, or open Deeper Breakdown.";
+        }
+      };
+
+      document.getElementById("hintBtn").onclick = () => {
+        extraBox.style.display = "block";
+        extraBox.innerHTML = `<div class="card-label">Hint</div><div>${formatTechText(item.retry_hint)}</div>`;
+      };
+
+      document.getElementById("deepBtn").onclick = () => {
+        extraBox.style.display = "block";
+        extraBox.innerHTML = `<div class="card-label">Deeper Breakdown</div><div>${deepText}</div>`;
+      };
+const followUpBox = document.getElementById("followUpBox");
+let activeFollowUp = null;
+
+function showFollowUpIfReady() {
+  const fu = shouldOfferFollowUp(item);
+  if (!fu) return;
+  activeFollowUp = fu;
+  followUpBox.style.display = "block";
+  followUpBox.innerHTML = `
+    <div class="card-label">Follow-Up Check (Confirming Understanding)</div>
+    <p style="margin:6px 0 10px;">${formatTechText(fu.prompt)}</p>
+    ${
+      fu.answer !== null
+        ? `<div class="controls-top">
+             <input id="followUpInput" type="text" placeholder="Type follow-up answer..." />
+             <button id="checkFollowUpBtn" class="primary">Check Follow-Up</button>
+           </div>
+           <div id="followUpFeedback" class="feedback"></div>`
+        : `<p class="subtitle" style="margin:0;">Clue: ${formatTechText(fu.hint)}</p>
+           <button id="doneFollowUpBtn" style="margin-top:8px;">I Can Explain This Clearly</button>`
+    }
+  `;
+
+  if (fu.answer !== null) {
+    document.getElementById("checkFollowUpBtn").onclick = () => {
+      const guess = document.getElementById("followUpInput").value.trim().toLowerCase();
+      const fb = document.getElementById("followUpFeedback");
+      if (!guess) {
+        fb.textContent = "Type a follow-up answer first.";
+        return;
+      }
+      if (guess === fu.answer.trim().toLowerCase()) {
+        helpTracker[item.id].passedFollowUp = true;
+        fb.textContent = "Solid—follow-up check passed.";
+      } else {
+        fb.textContent = `Not quite—hint: ${fu.hint}`;
+      }
+    };
+  } else {
+    document.getElementById("doneFollowUpBtn").onclick = () => {
+      helpTracker[item.id].passedFollowUp = true;
+      followUpBox.innerHTML = `<div class="card-label">Follow-Up Check</div><div class="feedback">Marked as reinforced.</div>`;
+    };
+  }
+}
+
+const checkBtnEl = document.getElementById("checkBtn");
+const origCheck = checkBtnEl.onclick;
+checkBtnEl.onclick = () => {
+  const guess = document.getElementById("answerInput").value.trim().toLowerCase();
+  const isCorrect = guess && guess === String(item.answer).trim().toLowerCase();
+  if (origCheck) origCheck();
+  if (guess && !isCorrect) {
+    recordWrongAttempt(item.id);
+    showFollowUpIfReady();
+  }
+};
+
+const hintBtnEl = document.getElementById("hintBtn");
+const origHint = hintBtnEl.onclick;
+hintBtnEl.onclick = () => {
+  if (origHint) origHint();
+  markNeedsFollowUp(item.id);
+  showFollowUpIfReady();
+};
+
+const deepBtnEl = document.getElementById("deepBtn");
+const origDeep = deepBtnEl.onclick;
+deepBtnEl.onclick = () => {
+  if (origDeep) origDeep();
+  markNeedsFollowUp(item.id);
+  showFollowUpIfReady();
+};
+    }
+
+async function loadCompartment(key) {
+  activeCompartment = key;
+  document.querySelectorAll(".compartments button").forEach((b) => b.classList.remove("active-tab"));
+  document.getElementById(`tab-${key}`).classList.add("active-tab");
+
+  const files = manifestData[key] || [];
+  const loaded = [];
+  for (const file of files) {
+    try {
+      const res = await fetch(file);
+      if (res.ok) loaded.push(await res.json());
+    } catch (_) {
+      // Skip unreadable file
+    }
+  }
+
+  allLessons = loaded;
+  currentLessonId = null;
+  applySearchFilter();
+}
+
+    document.getElementById("tab-general").onclick = () => loadCompartment("general");
+    document.getElementById("tab-mechatronics").onclick = () => loadCompartment("mechatronics");
+    document.getElementById("tab-ee").onclick = () => loadCompartment("ee");
+
+    document.getElementById("searchBtn").onclick = applySearchFilter;
+    document.getElementById("searchInput").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") applySearchFilter();
+    });
+    document.getElementById("clearSearchBtn").onclick = () => {
+      document.getElementById("searchInput").value = "";
+      applySearchFilter();
+    };
+
+    document.getElementById("randomBtn").onclick = () => {
+      if (visibleLessons.length > 0) {
+        const pick = visibleLessons[Math.floor(Math.random() * visibleLessons.length)];
+        selectLessonById(pick.id);
+      }
+    };
+
+    updateProgress();
+    loadManifest().then(() => loadCompartment("general"));
+
+// Tracks topics where the user opened Hint/Breakdown or missed an attempt
+const helpTracker = {};
+
+function markNeedsFollowUp(topicId) {
+  if (!helpTracker[topicId]) {
+    helpTracker[topicId] = { usedHelp: false, wrongAttempts: 0, passedFollowUp: false };
+  }
+  helpTracker[topicId].usedHelp = true;
+}
+
+function recordWrongAttempt(topicId) {
+  if (!helpTracker[topicId]) {
+    helpTracker[topicId] = { usedHelp: false, wrongAttempts: 0, passedFollowUp: false };
+  }
+  helpTracker[topicId].wrongAttempts += 1;
+}
+
+function shouldOfferFollowUp(item) {
+  const state = helpTracker[item.id];
+  if (!state || state.passedFollowUp) return null;
+  if (!state.usedHelp && state.wrongAttempts === 0) return null;
+  return buildOptionAFollowUp(item);
+}
+
+// Deterministic numeric variations (Option A) for common engineering/math patterns
+function buildOptionAFollowUp(item) {
+  const text = `${item.id} ${item.title} ${item.lesson}`.toLowerCase();
+
+  // Ohm's law power: P = V * I
+  if (text.includes("power") && (text.includes("v = i * r") || text.includes("p = v * i"))) {
+    const v = 24;
+    const i = 1.5;
+    return {
+      prompt: `Follow-up check: A ${v} V supply drives a ${i} A load. What is the power in watts (W)?`,
+      answer: String(v * i),
+      hint: `Multiply ${v} V by ${i} A.`
+    };
+  }
+
+  // Voltage divider: Vout = Vin * (R2 / (R1 + R2))
+  if (text.includes("divider") || text.includes("vout")) {
+    const vin = 12;
+    const r1 = 10;
+    const r2 = 30;
+    const vout = (vin * r2) / (r1 + r2);
+    return {
+      prompt: `Follow-up check: A voltage divider has R1 = ${r1} kOhm and R2 = ${r2} kOhm across ${vin} V. What is Vout in volts?`,
+      answer: String(vout),
+      hint: `Calculate ${vin} * (${r2} / (${r1} + ${r2})).`
+    };
+  }
+
+  // RC time constant: tau = R * C
+  if (text.includes("time constant") || text.includes("tau")) {
+    const r = 2000;
+    const c = 0.005;
+    return {
+      prompt: `Follow-up check: With R = ${r} Ohm and C = ${c} F, what is the RC time constant tau in seconds?`,
+      answer: String(r * c),
+      hint: `Multiply ${r} by ${c}.`
+    };
+  }
+
+  // PWM average voltage: V_avg = duty * V_supply
+  if (text.includes("duty cycle") || text.includes("pwm")) {
+    const vSupply = 12;
+    const duty = 0.5;
+    return {
+      prompt: `Follow-up check: A ${vSupply} V supply runs at a 50% PWM duty cycle. What is the average voltage in volts?`,
+      answer: String(vSupply * duty),
+      hint: `Take 50% (0.5) of ${vSupply} V.`
+    };
+  }
+
+  // Fallback check if a topic isn't a numeric formula variation
+  return {
+    prompt: `Follow-up check: In your own words, what is the main mistake or trap to watch for in "${item.title}"?`,
+    answer: null,
+    hint: item.retry_hint || "Review the 'Why It Matters' box above."
+  };
+}
+  </script>
+</body>
+</html>

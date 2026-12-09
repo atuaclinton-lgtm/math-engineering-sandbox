@@ -1,0 +1,53 @@
+{
+  "general": [
+    "../topics/general_math_logic/bridges/07_trig_forces_angles.json",
+    "../topics/general_math_logic/bridges/08_vectors_transforms_dh.json",
+    "../topics/general_math_logic/bridges/09_encoder_ticks_odometry.json",
+    "../topics/general_math_logic/bridges/10_sampling_filtering.json",
+    "../topics/general_math_logic/bridges/11_motion_profiles.json",
+    "../topics/general_math_logic/bridges/12_phasors_diff_eq.json",
+    "../topics/general_math_logic/Foundations & Arithmetic/01_foundations.json",
+    "../topics/general_math_logic/Foundations & Arithmetic/02_factors_primes.json",
+    "../topics/general_math_logic/Foundations & Arithmetic/06_fractions.json",
+    "../topics/general_math_logic/Foundations & Arithmetic/07_negative_numbers.json",
+    "../topics/general_math_logic/Foundations & Arithmetic/08_exponents.json",
+    "../topics/general_math_logic/Logic & Patterns/09_logic_statements.json",
+    "../topics/general_math_logic/Logic & Patterns/10_and_or_logic.json",
+    "../topics/general_math_logic/Logic & Patterns/12_number_patterns.json",
+    "../topics/general_math_logic/Logic & Patterns/16_not_logic.json",
+    "../topics/general_math_logic/Ratios, Proportions, Percentages & Early Algebra/03_ratios_proportions.json",
+    "../topics/general_math_logic/Ratios, Proportions, Percentages & Early Algebra/04_variables_equations.json",
+    "../topics/general_math_logic/Ratios, Proportions, Percentages & Early Algebra/05_angles_shapes.json",
+    "../topics/general_math_logic/Ratios, Proportions, Percentages & Early Algebra/11_percentages.json",
+    "../topics/general_math_logic/Ratios, Proportions, Percentages & Early Algebra/17_two_step_balance.json",
+    "../topics/general_math_logic/Smart Hacks & Speed Tricks/13_hack_multiply_5.json",
+    "../topics/general_math_logic/Smart Hacks & Speed Tricks/14_hack_square_ends_5.json",
+    "../topics/general_math_logic/Smart Hacks & Speed Tricks/15_hack_10_percent.json"
+  ],
+  "mechatronics": [
+    "../topics/mechatronics_robotics/01_units_conversions.json",
+    "../topics/mechatronics_robotics/02_vectors_frames.json",
+    "../topics/mechatronics_robotics/03_kinematics_basics.json",
+    "../topics/mechatronics_robotics/04_torque_power.json",
+    "../topics/mechatronics_robotics/05_actuators_profiles.json",
+    "../topics/mechatronics_robotics/06_sensors_adc.json",
+    "../topics/mechatronics_robotics/07_control_loops.json",
+    "../topics/mechatronics_robotics/08_state_machines.json",
+    "../topics/mechatronics_robotics/09_vision_spatial_geometry.json",
+    "../topics/mechatronics_robotics/10_system_budgets_reliability.json"
+  ],
+  "ee": [
+    "../topics/electrical_electronics/01_ohms_law_power.json",
+    "../topics/electrical_electronics/02_divider_circuits.json",
+    "../topics/electrical_electronics/03_kirchhoffs_laws.json",
+    "../topics/electrical_electronics/04_capacitors_rc_time.json",
+    "../topics/electrical_electronics/05_pwm_duty_cycle.json",
+    "../topics/electrical_electronics/06_transistors_switches.json",
+    "../topics/electrical_electronics/07_opamp_scaling.json",
+    "../topics/electrical_electronics/08_power_regulators.json",
+    "../topics/electrical_electronics/09_pullup_pulldown.json",
+    "../topics/electrical_electronics/10_flyback_hbridge.json",
+    "../topics/electrical_electronics/11_decoupling_capacitors.json",
+    "../topics/electrical_electronics/12_serial_buses.json"
+  ]
+}

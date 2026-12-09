@@ -1,0 +1,10 @@
+{
+  "id": "10_and_or_logic",
+  "title": "AND vs. OR in Logic",
+  "why": "Helps you read rules accurately in search filters, coding conditions, and everyday decisions.",
+  "lesson": "AND means every condition must be true at the same time. OR means at least one condition is true (and having both true also counts).",
+  "question": "A game unlocks a bonus if you score 10+ points OR collect a star. You score 12 points and 0 stars. Does the bonus unlock? Answer 'yes' or 'no'.",
+  "answer": "yes",
+  "retry_hint": "With OR, only one part needs to be true. You scored 12 points, which is 10 or more.",
+  "deep_explanation": "Because the rule uses OR, the game checks 'points >= 10' and 'has star'. Points >= 10 is true (12 >= 10), while has star is false (0). One true side makes an OR statement true overall. If it had used AND, you would have needed both."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mr_06_sensors_adc",
+  "title": "Sensor Scaling & ADC Counts",
+  "why": "Turns raw analog-to-digital converter (ADC) numbers from sensors into real physical units like volts, distance, or angle.",
+  "lesson": "If a 12-bit ADC spans 0 to 4095 counts for 0 to 3.3 V, each count is roughly 3.3 / 4095 V. Halfway up the scale (around 2048 counts) is about half the voltage.",
+  "question": "A sensor output is scaled linearly from 0 to 100 cm across 0 to 1000 raw units. What distance in cm corresponds to 250 raw units?",
+  "answer": "25",
+  "retry_hint": "250 out of 1000 is 1/4 (25%) of the full range.",
+  "deep_explanation": "Because the scale is linear, (250 / 1000) * 100 cm = 0.25 * 100 cm = 25 cm. Always check zero-offset and end-point calibration before trusting raw sensor values in control code."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "11_percentages",
+  "title": "Percentages as Parts of 100",
+  "why": "Makes discounts, battery levels, and scale changes easy to compare on the same 100-part scale.",
+  "lesson": "Percent means 'out of 100'. So 25% is 25 out of 100, which is the same as 1/4 or 0.25.",
+  "question": "A jacket costs $80 and is 10% off. How many dollars is the discount?",
+  "answer": "8",
+  "retry_hint": "10% of a number is the same as dividing that number by 10.",
+  "deep_explanation": "100% of $80 is $80. Since 10% is one-tenth of 100% (100 / 10 = 10), 10% of $80 is one-tenth of $80: 80 / 10 = $8. After the discount, you would pay 80 - 8 = $72."
+}

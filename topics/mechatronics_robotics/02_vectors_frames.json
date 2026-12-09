@@ -1,0 +1,10 @@
+{
+  "id": "mr_02_vectors_frames",
+  "title": "Position Vectors & Moving Frames",
+  "why": "Lets a system know where a target or sensor point sits when a carriage, arm, or camera mount moves relative to a fixed base.",
+  "lesson": "If a sensor sits at position (2, 5) relative to a moving carriage, and the carriage itself is at (10, 3) relative to the base, add matching coordinates to find the position from the base: (2 + 10, 5 + 3) = (12, 8).",
+  "question": "A mount sits at offset (3, 4) from a moving platform, and the platform is at (10, 2) from the base. What is the x-coordinate from the base?",
+  "answer": "13",
+  "retry_hint": "Add the x values together: 3 + 10.",
+  "deep_explanation": "Coordinate frames track 'where something is relative to what.' Adding the platform's base x-position (10) and the mount's local x-offset (3) shifts the point into the base frame at x = 13 (and y = 4 + 2 = 6)."
+}

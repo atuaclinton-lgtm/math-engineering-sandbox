@@ -1,0 +1,10 @@
+{
+  "id": "mr_10_system_budgets_reliability",
+  "title": "Power Budgets, Cycle Time & Margins",
+  "why": "Prevents brownouts, overheating, and missed deadlines when multiple motors, controllers, and sensors run together.",
+  "lesson": "Total current draw in a parallel rail is roughly the sum of active parts (plus margin). If a system draws 2 A continuously, a 10 Ah battery gives roughly 10 / 2 = 5 hours in ideal terms before derating.",
+  "question": "Three modules draw 1.5 A, 0.5 A, and 2.0 A on the same supply rail. What is their total current draw in amps?",
+  "answer": "4",
+  "retry_hint": "Add all three currents together: 1.5 + 0.5 + 2.0.",
+  "deep_explanation": "Total current = 1.5 + 0.5 + 2.0 = 4.0 A. In real builds, peak startup currents (like motors starting up) and safety margins mean you size supplies and fuses above steady average draw rather than right on the edge."
+}

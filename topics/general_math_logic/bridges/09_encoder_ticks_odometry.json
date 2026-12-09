@@ -1,0 +1,10 @@
+{
+  "id": "math_09_encoder_ticks_odometry",
+  "title": "Encoder Ticks, Quadrature & Wheel Odometry",
+  "why": "Translates raw motor optical/magnetic encoder pulse counts into precise physical distance traveled and wheel velocity.",
+  "lesson": "Quadrature encoders output two phase-shifted signals (A and B) yielding 4x edge resolution per CPR (counts per revolution). Distance per tick = (pi * wheel_diameter) / (CPR * 4). Total distance = ticks * distance_per_tick.",
+  "question": "A wheel with circumference 0.5 meters uses a 100 CPR quadrature encoder in 4x decoding mode (400 ticks/rev). If the wheel turns 800 ticks, how many meters did it travel?",
+  "answer": "1",
+  "retry_hint": "Find revolutions first (800 / 400 = 2 revs), then multiply by circumference (0.5 m).",
+  "deep_explanation": "Total revs = 800 ticks / (100 * 4 ticks/rev) = 2 revolutions. Distance = 2 * 0.5 m = 1.0 meter. In real mobile robots, wheel slip and surface bumps introduce drift, so odometry is combined with IMUs or vision."
+}

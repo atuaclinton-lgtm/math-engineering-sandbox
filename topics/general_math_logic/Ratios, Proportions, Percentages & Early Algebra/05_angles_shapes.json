@@ -1,0 +1,9 @@
+{
+  "id": "05_angles_shapes",
+  "title": "Angles and Basic Shapes",
+  "why": "Helps you measure turns, fit parts together, and find how much space or edge a shape has.",
+  "lesson": "A straight line is 180 degrees, and a right corner (square corner) is 90 degrees. Area measures the inside space of a flat shape.",
+  "question": "A straight line is 180 degrees. If one angle on that line is 70 degrees, how many degrees is the other angle?",
+  "answer": "110",
+  "retry_hint": "Take the full straight line (180) and subtract 70."
+}

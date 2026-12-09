@@ -1,0 +1,9 @@
+{
+  "id": "02_factors_primes",
+  "title": "Factors and Prime Numbers",
+  "why": "Splitting things into equal groups helps with sharing, sizing, and simplifying fractions.",
+  "lesson": "A factor divides a number evenly with no remainder. A prime number is greater than 1 and only has two factors: 1 and itself.",
+  "question": "Is 13 a prime number? Answer 'yes' or 'no'.",
+  "answer": "yes",
+  "retry_hint": "Try dividing 13 by 2, 3, 4, 5, and 6. None divide evenly, so 13 is prime."
+}

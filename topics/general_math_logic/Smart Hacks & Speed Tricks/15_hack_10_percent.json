@@ -1,0 +1,10 @@
+{
+  "id": "15_hack_10_percent",
+  "title": "Smart Hack: 10% and 5% Shortcut",
+  "why": "Lets you find tips, discounts, and percentage changes in your head without a calculator.",
+  "lesson": "Move the decimal point one spot left to get 10%. Cut 10% in half to get 5%. Then combine pieces like 15% (10% + 5%) or 20% (two 10%s).",
+  "question": "Using 10% and 5%, what is 15% of 60?",
+  "answer": "9",
+  "retry_hint": "10% of 60 is 6. Half of 6 is 3 (that is 5%). Add them: 6 + 3.",
+  "deep_explanation": "15% splits cleanly into 10% + 5%. Ten percent of 60 is 6 (moving the decimal one place left from 60.0 to 6.0). Five percent is half of 10%, which is 3. Adding 6 + 3 gives 9."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "math_07_trig_forces_angles",
+  "title": "Trigonometry for Forces, Ramps & Camera Tilt",
+  "why": "Resolves angled forces, incline gravity components, and camera tilt angles into orthogonal horizontal and vertical axes.",
+  "lesson": "For a force vector F at angle theta to the horizontal: F_x = F * cos(theta) and F_y = F * sin(theta). On an inclined plane of angle theta, gravity's down-slope force component is F_parallel = m * g * sin(theta).",
+  "question": "A robot pulls a cable with 100 N of force at an angle of 30 degrees to the ground. Using sin(30)=0.5 and cos(30)=0.866, what is the horizontal force F_x in Newtons?",
+  "answer": "86.6",
+  "retry_hint": "Multiply total force (100 N) by cos(30) = 0.866.",
+  "deep_explanation": "F_x = 100 * cos(30 deg) = 100 * 0.866 = 86.6 N. The vertical lifting component is F_y = 100 * sin(30 deg) = 50 N. Always double-check whether your angle is referenced to horizontal or vertical."
+}

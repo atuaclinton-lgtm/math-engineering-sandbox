@@ -1,0 +1,10 @@
+{
+  "id": "math_11_motion_profiles",
+  "title": "Trapezoidal Motion Profiles & Acceleration",
+  "why": "Ramps motor speed smoothly up and down to avoid motor stall, frame vibration, or lost steps during fast positioning.",
+  "lesson": "A trapezoidal velocity profile has 3 phases: constant acceleration (a), cruising velocity (v_max), and constant deceleration (-a). Distance during acceleration phase is s_accel = 0.5 * a * t_accel^2.",
+  "question": "A stepper accelerates from rest at 2 m/s^2 for 3 seconds. What distance in meters does it cover during acceleration?",
+  "answer": "9",
+  "retry_hint": "Use s = 0.5 * a * t^2 with a = 2 and t = 3.",
+  "deep_explanation": "s = 0.5 * 2 * (3^2) = 1 * 9 = 9 meters. Reaching maximum target speed smoothly prevents high inertia loads from jerking mechanical gantries or tearing belt drives."
+}

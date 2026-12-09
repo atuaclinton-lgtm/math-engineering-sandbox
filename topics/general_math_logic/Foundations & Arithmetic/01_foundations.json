@@ -1,0 +1,9 @@
+{
+  "id": "01_foundations",
+  "title": "Order of Operations",
+  "why": "So two people solving the same math line get the same answer.",
+  "lesson": "Multiply and divide before you add and subtract, unless parentheses tell you to go first.",
+  "question": "What is 10 - 2 * 3?",
+  "answer": "4",
+  "retry_hint": "Do 2 * 3 first (which is 6), then do 10 - 6."
+}

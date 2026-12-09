@@ -1,0 +1,9 @@
+{
+  "id": "04_variables_equations",
+  "title": "Variables and Simple Equations",
+  "why": "Lets you find a missing number when you know the total or the rule connecting the parts.",
+  "lesson": "A letter like x stands for an unknown number. Whatever you do to one side of an equals sign, do the same to the other to keep it balanced.",
+  "question": "If x + 5 = 12, what number is x?",
+  "answer": "7",
+  "retry_hint": "Subtract 5 from both sides: x = 12 - 5."
+}

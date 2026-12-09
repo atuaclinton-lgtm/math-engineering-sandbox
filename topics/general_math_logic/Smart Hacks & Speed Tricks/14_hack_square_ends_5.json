@@ -1,0 +1,10 @@
+{
+  "id": "14_hack_square_ends_5",
+  "title": "Smart Hack: Square Numbers Ending in 5",
+  "why": "Allows you to square numbers like 25, 35, or 65 instantly in your head.",
+  "lesson": "Multiply the first digit by the next whole number above it, then stick '25' on the end. For 35^2: 3 * 4 = 12, then add 25 -> 1225.",
+  "question": "Use the hack: What is 25^2?",
+  "answer": "625",
+  "retry_hint": "First digit is 2. Multiply 2 by the next number (3) to get 6. Put 25 at the end.",
+  "deep_explanation": "Any number ending in 5 can be written as (10n + 5). When you square it, (10n + 5)^2 = 100n(n + 1) + 25. The 100n(n+1) part gives the front digits, and the +25 always finishes the end!"
+}

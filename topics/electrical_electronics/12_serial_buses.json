@@ -1,0 +1,10 @@
+{
+  "id": "ee_12_serial_buses",
+  "title": "Serial Communication Buses (UART, I2C, SPI)",
+  "why": "Connects microcontrollers to sensors, displays, motor drivers, and co-processors over clean digital bus lines.",
+  "lesson": "UART is asynchronous 2-wire point-to-point (TX/RX). I2C is synchronous multi-drop 2-wire (SDA/SCL) using open-drain lines that require pull-up resistors. SPI is high-speed synchronous 4-wire (MOSI, MISO, SCK, CS) with dedicated chip selects.",
+  "question": "Which serial bus protocol uses open-drain lines and REQUIRES external pull-up resistors on SDA and SCL to function?",
+  "answer": "i2c",
+  "retry_hint": "Type 'i2c' (or I2C). It uses 2 wires with pull-up resistors.",
+  "deep_explanation": "I2C devices only pull SDA/SCL lines LOW; pull-up resistors drag the lines HIGH when idle. This enables multiple devices to share the bus safely without contention shorts."
+}
